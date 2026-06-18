@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Personal Portfolio Website">
+    <meta name="keywords" content="Portfolio, Student, Web Developer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Akhi</h1>
+    <p>Student | Future Web Developer</p>
+</header>
+
+<nav aria-label="Main Navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a first-year student interested in web development and technology.
+        I enjoy learning HTML, CSS, and creating websites.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <article class="card">
+        <h3>HTML</h3>
+        <p>Basic webpage development.</p>
+    </article>
+
+    <article class="card">
+        <h3>CSS</h3>
+        <p>Basic website styling.</p>
+    </article>
+
+    <article class="card">
+        <h3>Java</h3>
+        <p>Beginner programming knowledge.</p>
+    </article>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <article class="card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website built using HTML5.</p>
+    </article>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form aria-label="Contact Form">
+        <label for="name">Name</label>
+        <input type="text" id="name" aria-label="Name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" aria-label="Email">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" aria-label="Message"></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Akhi Portfolio</p>
+</footer>
+
+</body>
+</html>
