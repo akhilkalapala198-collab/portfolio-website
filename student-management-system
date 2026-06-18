@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+padding:20px;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+h1{
+text-align:center;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+padding:10px 20px;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid #ddd;
+}
+
+th,td{
+padding:10px;
+text-align:center;
+}
+
+.delete{
+background:red;
+color:white;
+border:none;
+padding:5px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Management System</h1>
+
+<input type="text" id="name" placeholder="Student Name">
+<input type="text" id="course" placeholder="Course">
+<input type="number" id="age" placeholder="Age">
+
+<button onclick="addStudent()">Add Student</button>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Course</th>
+<th>Age</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="studentTable">
+</tbody>
+</table>
+
+</div>
+
+<script>
+
+function addStudent(){
+
+let name=document.getElementById("name").value;
+let course=document.getElementById("course").value;
+let age=document.getElementById("age").value;
+
+if(name===""||course===""||age===""){
+alert("Fill all fields");
+return;
+}
+
+let table=document.getElementById("studentTable");
+
+let row=table.insertRow();
+
+row.insertCell(0).innerHTML=name;
+row.insertCell(1).innerHTML=course;
+row.insertCell(2).innerHTML=age;
+
+let action=row.insertCell(3);
+
+action.innerHTML=
+'<button class="delete" onclick="deleteRow(this)">Delete</button>';
+
+document.getElementById("name").value="";
+document.getElementById("course").value="";
+document.getElementById("age").value="";
+}
+
+function deleteRow(btn){
+btn.parentElement.parentElement.remove();
+}
+
+</script>
+
+</body>
+</html>
